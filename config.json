@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "seaworld",
+      "platform": "twitch",
+      "price": 25
+    },
+    {
       "name": "n*nbeliever",
       "platform": "discord",
       "price": 250
