@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "cuatro",
+      "platform": "epicgames",
+      "price": 150
+    },
+    {
       "name": "mikeandike",
       "platform": "instagram",
       "price": 75
