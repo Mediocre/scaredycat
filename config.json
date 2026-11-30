@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "knuckleheads",
+      "platform": "minecraft",
+      "price": 25
+    },
+    {
       "name": "seaworld",
       "platform": "twitch",
       "price": 25
