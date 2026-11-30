@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "mikeandike",
+      "platform": "instagram",
+      "price": 75
+    },
+    {
       "name": "knuckleheads",
       "platform": "minecraft",
       "price": 25
