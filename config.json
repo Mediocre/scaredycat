@@ -1,11 +1,6 @@
 {
   "accounts": [
     {
-      "name": "rainic*rn",
-      "platform": "discord",
-      "price": 175
-    },
-    {
       "name": "cuatro",
       "platform": "epicgames",
       "price": 150
