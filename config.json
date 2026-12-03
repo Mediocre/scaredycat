@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "j*ilbait",
+      "platform": "discord",
+      "price": 150
+    },
+    {
       "name": "1900r*grat",
       "platform": "discord",
       "price": 50
