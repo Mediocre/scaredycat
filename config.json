@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "1900r*grat",
+      "platform": "discord",
+      "price": 50
+    },
+    {
       "name": "cuatro",
       "platform": "epicgames",
       "price": 150
