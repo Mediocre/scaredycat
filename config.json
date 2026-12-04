@@ -946,11 +946,6 @@
       "price": 100
     },
     {
-      "name": "vegetating",
-      "platform": "telegram",
-      "price": 50
-    },
-    {
       "name": "potstickers",
       "platform": "telegram",
       "price": 50
