@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "saltflat",
+      "platform": "minecraft",
+      "price": 25
+    },
+    {
       "name": "bootlickers",
       "platform": "minecraft",
       "price": 15
