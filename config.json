@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "buriedtreasure",
+      "platform": "instagram",
+      "price": 50
+    },
+    {
       "name": "c*milacabello",
       "platform": "discord",
       "price": 225
