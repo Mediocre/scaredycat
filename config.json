@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "bootlickers",
+      "platform": "minecraft",
+      "price": 15
+    },
+    {
       "name": "slappythedummy",
       "platform": "telegram",
       "price": 25
