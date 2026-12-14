@@ -2511,11 +2511,6 @@
       "price": 300
     },
     {
-      "name": "crude",
-      "platform": "epicgames",
-      "price": 150
-    },
-    {
       "name": "buddhist",
       "platform": "epicgames",
       "price": 125
