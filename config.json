@@ -3056,11 +3056,6 @@
       "price": 10
     },
     {
-      "name": "captcha@outlook.com",
-      "platform": "emails",
-      "price": 75
-    },
-    {
       "name": "boulevard@hotmail.com",
       "platform": "emails",
       "price": 75
