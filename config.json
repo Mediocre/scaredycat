@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "b*njibluebills",
+      "platform": "discord",
+      "price": 150
+    },
+    {
       "name": "n*ltu",
       "platform": "discord",
       "price": 75
