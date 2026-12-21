@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "b*tteringram",
+      "platform": "twitter",
+      "price": 75
+    },
+    {
       "name": "d4vd",
       "platform": "epic",
       "price": 75
