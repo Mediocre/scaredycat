@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "constrains",
+      "platform": "epic",
+      "price": 15
+    },
+    {
       "name": "dingbat",
       "platform": "steam",
       "price": 50
