@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "eyeofagamotto",
+      "platform": "telegram",
+      "price": 25
+    },
+    {
       "name": "xaviersschoolforgiftedyoungsters",
       "platform": "telegram",
       "price": 15
