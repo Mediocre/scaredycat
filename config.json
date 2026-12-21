@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "wellbehaved",
+      "platform": "steam",
+      "price": 25
+    },
+    {
       "name": "cockadoodledoo",
       "platform": "steam",
       "price": 15
