@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "d4vd",
+      "platform": "epic",
+      "price": 75
+    },
+    {
       "name": "argumentative",
       "platform": "epic",
       "price": 35
