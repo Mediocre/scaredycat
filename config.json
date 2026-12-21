@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "nickfury",
+      "platform": "minecraft",
+      "price": 225
+    },
+    {
       "name": "desensitizes",
       "platform": "minecraft",
       "price": 35
