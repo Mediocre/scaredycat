@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "uch*ha",
+      "platform": "github",
+      "price": 500
+    },
+    {
       "name": "saltflat",
       "platform": "minecraft",
       "price": 25
