@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "xaviersschoolforgiftedyoungsters",
+      "platform": "telegram",
+      "price": 15
+    },
+    {
       "name": "tri*d",
       "platform": "twitter",
       "price": 1500
