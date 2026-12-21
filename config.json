@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "zipcode",
+      "platform": "epic",
+      "price": 15
+    },
+    {
       "name": "constrains",
       "platform": "epic",
       "price": 15
