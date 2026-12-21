@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "desensitizes",
+      "platform": "minecraft",
+      "price": 35
+    },
+    {
       "name": "uch*ha",
       "platform": "github",
       "price": 500
