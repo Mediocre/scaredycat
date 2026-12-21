@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "sawedoffshotgun",
+      "platform": "telegram",
+      "price": 35
+    },
+    {
       "name": "eyeofagamotto",
       "platform": "telegram",
       "price": 25
