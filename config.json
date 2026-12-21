@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "argumentative",
+      "platform": "epic",
+      "price": 35
+    },
+    {
       "name": "zipcode",
       "platform": "epic",
       "price": 15
