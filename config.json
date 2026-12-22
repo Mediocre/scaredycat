@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "kermitthefrog",
+      "platform": "steam",
+      "price": 50
+    },
+    {
       "name": "s*smula",
       "platform": "discord",
       "price": 150
