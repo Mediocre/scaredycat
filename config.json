@@ -1,11 +1,6 @@
 {
   "accounts": [
     {
-      "name": "t*ied",
-      "platform": "twitter",
-      "price": 1500
-    },
-    {
       "name": "dp*",
       "platform": "discord",
       "price": "offer"
