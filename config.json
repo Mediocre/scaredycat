@@ -71,11 +71,6 @@
       "price": 35
     },
     {
-      "name": "zipcode",
-      "platform": "epicgames",
-      "price": 15
-    },
-    {
       "name": "constrains",
       "platform": "epicgames",
       "price": 15
