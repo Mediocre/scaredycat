@@ -1,6 +1,11 @@
 {
   "accounts": [
     {
+      "name": "bf*",
+      "platform": "discord",
+      "price": "offer"
+    },
+    {
       "name": "s*nroof",
       "platform": "discord",
       "price": 35
